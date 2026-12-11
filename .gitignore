@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Entornos virtuales y caché de Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos: no se publican por confidencialidad
+*.csv
+
+# Archivos temporales de Office
+~$*
